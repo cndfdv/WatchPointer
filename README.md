@@ -6,11 +6,7 @@ Turn your Apple Watch into a Bluetooth pointer and remote for your Mac. Aim at t
 
 The watch connects directly to your Mac over Bluetooth. WatchPointer runs without a server.
 
-[Install](#install) · [Gestures](#gestures) · [Dictation](#dictation) · [Troubleshooting](#troubleshooting) · [Releases](https://github.com/cndfdv/WatchPointer/releases)
-
-<p align="center">
-  <img src="docs/demo.webp" width="360" alt="An Apple Watch held like a remote moves the pointer on a MacBook">
-</p>
+[Install](#install) · [Gestures](#gestures) · [Dictation](#dictation) · [Troubleshooting](#troubleshooting) · [Releases](https://github.com/cndfdv/WatchPointer/releases) · [Issues](https://github.com/cndfdv/WatchPointer/issues)
 
 ## Install
 
@@ -126,4 +122,4 @@ Pointer packets use a separate path. A nearby Bluetooth device that speaks that 
 
 ## Contributing and license
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for test commands and bug reports. WatchPointer is available under the [MIT License](LICENSE). The original pointer project was created by Umar Afzal. [Original WatchPointer project](https://github.com/umarz317/WatchPointer)
+See [CONTRIBUTING.md](CONTRIBUTING.md) for test commands and bug reports. WatchPointer is available under the [MIT License](LICENSE). The original pointer project was created by Umar Afzal.
