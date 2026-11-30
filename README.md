@@ -40,6 +40,16 @@ Allow **Bluetooth** when macOS prompts you. In the WatchPointer menu bar menu, c
 
 The first pairing connects the watch to your Mac. The six-digit pairing authorizes browser tabs, Spaces, Mission Control, and dictation. Choose **Forget Watch Input** in the Mac menu to revoke that authorization.
 
+### Upgrading from 1.3 or earlier
+
+The 1.4 packages have new default identifiers. macOS and watchOS treat them as separate apps. Keep your old apps available until the new pair works.
+
+1. Quit the old Mac receiver. Follow the installation steps above. To keep the old Mac build alongside the new one, use `Mac/build-app.sh Mac/.build/app-1.4.0` and `open Mac/.build/app-1.4.0/WatchPointer.app` in Terminal. Grant Bluetooth and Accessibility when prompted.
+2. Install the 1.4 watch app and open it using the new teal icon. To keep both watch apps when using a custom bundle identifier, give the new build a fresh identifier under your Apple development team. If you use matched local builds, set that Watch identifier in `.local/watch-signing.xcconfig` and rebuild both apps into a new output folder. [Matched local build instructions](#troubleshooting)
+3. Choose your Mac on the watch, check that the pointer moves, and complete **Pair Watch Input** again. Reapply any pointer smoothing or panel preferences you changed.
+
+If you need to switch back, quit the 1.4 receiver and open the previous app on each device.
+
 ## Gestures
 
 Use the large pad on the main watch screen.
@@ -108,10 +118,6 @@ With your Apple Development signing identity available in Xcode, run `./build-lo
 
 </details>
 
-## Sky Shot
-
-Open `Game/index.html` in a browser, press **F** for full screen, and tap the watch to start. Aim at paper planes as the sky turns from morning to sunset. Bullseyes count double and gold planes count triple.
-
 ## How it works
 
 - **Watch** reads gravity and gyroscope samples 100 times a second. Gravity stabilizes vertical aim, and the gyroscope tracks horizontal turns. Each sample includes a watch timestamp.
@@ -122,4 +128,4 @@ Pointer packets use a separate path. A nearby Bluetooth device that speaks that 
 
 ## Contributing and license
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for test commands and bug reports. WatchPointer is available under the [MIT License](LICENSE). The original pointer project was created by Umar Afzal.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for test commands and bug reports. WatchPointer is available under the [MIT License](LICENSE).

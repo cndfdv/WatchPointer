@@ -38,6 +38,10 @@ plist_value() {
     printf 'CFBundlePackageType must be APPL\n' >&2
     exit 1
 }
+[[ "$(plist_value CFBundleIdentifier)" == io.github.cndfdv.watchpointer.mac ]] || {
+    printf 'Unexpected Mac bundle identifier\n' >&2
+    exit 1
+}
 [[ "$(plist_value LSUIElement)" == true ]] || {
     printf 'LSUIElement must be true for a menu bar app\n' >&2
     exit 1
